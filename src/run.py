@@ -65,7 +65,7 @@ print("Running optimization with the following metadata:", METADATA, sep="\n")
 print("Saving results to:", result_dir)
 
 if not os.path.exists(result_dir):
-    os.mkdir(result_dir)
+    os.makedirs(result_dir, exist_ok=True)
 with open(os.path.join(result_dir, "README.md"), "w") as f:
     f.write(f"# Result\n## Metadata\n{METADATA}\n")
 if parser.parse_args().reuse_model and os.path.exists(last_model_path):

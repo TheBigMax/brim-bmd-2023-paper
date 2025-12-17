@@ -1,7 +1,7 @@
 from typing import Any
 
-from brim.core import Attachment
-from brim.rider.base_connections import LeftShoulderBase, RightShoulderBase
+from symbrim.core import Attachment
+from symbrim.rider.base_connections import LeftShoulderBase, RightShoulderBase
 from sympy import Matrix
 from sympy.physics.mechanics import (
     PinJoint, ReferenceFrame, dynamicsymbols, Point, System)

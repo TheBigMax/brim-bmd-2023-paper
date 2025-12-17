@@ -13,8 +13,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import sympy as sm
 import sympy.physics.mechanics as me
-from brim.core.base_classes import BrimBase
-from brim.utilities.plotting import Plotter
+from symbrim.core.base_classes import BrimBase
+from symbrim.utilities.plotting import Plotter
 from matplotlib.animation import FuncAnimation
 from scipy.interpolate import CubicSpline
 from symmeplot.matplotlib import PlotBody, PlotVector

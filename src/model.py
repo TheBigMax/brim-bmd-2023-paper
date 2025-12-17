@@ -1,9 +1,9 @@
 import bicycleparameters as bp
-import brim as bm
-import brim.rider as bmr
+import symbrim as bm
+import symbrim.rider as bmr
 import sympy as sm
 import sympy.physics.mechanics as me
-from brim.utilities.parametrize import get_inertia_vals
+from symbrim.utilities.parametrize import get_inertia_vals
 from dtk.bicycle import benchmark_to_moore
 from scipy.optimize import fsolve
 

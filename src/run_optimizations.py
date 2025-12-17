@@ -13,7 +13,7 @@ for i in args.n:
     result_dir = os.path.join(output_dir, f"optimization{i}")
     if os.path.exists(result_dir):
         shutil.rmtree(result_dir)
-    os.mkdir(result_dir)
+    os.makedirs(result_dir, exist_ok=True)
 opt_options = [
     "--bicycle-only --steer-with PEDAL_STEER_TORQUE --bicycle-parametrization Browser",
     "--bicycle-only --steer-with PEDAL_STEER_TORQUE --bicycle-parametrization Pista",

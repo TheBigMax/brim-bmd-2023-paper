@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum, auto, unique
 
-import brim as bm
+import symbrim as bm
 import numpy as np
 import numpy.typing as npt
 import sympy as sm
